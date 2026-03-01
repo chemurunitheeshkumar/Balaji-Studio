@@ -1,0 +1,18 @@
+<svg width="32" height="32" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fav-gold" x1="0" y1="0" x2="240" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E6C76B"/>
+      <stop offset="1" stop-color="#C9A84C"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Black Background Square -->
+  <rect width="240" height="240" rx="40" fill="#000000" />
+  
+  <!-- Camera Body & Top shifted slightly for better vertical center in box -->
+  <path d="M40 95 A15 15 0 0 1 55 80 H95 L110 60 A15 15 0 0 1 125 50 H135 A15 15 0 0 1 150 60 L165 80 H185 A15 15 0 0 1 200 95 V165 A15 15 0 0 1 185 180 H55 A15 15 0 0 1 40 165 V95 Z" 
+        stroke="url(#fav-gold)" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <!-- Shutter Small Circle -->
+  <circle cx="180" cy="95" r="8" fill="url(#fav-gold)" />
+</svg>

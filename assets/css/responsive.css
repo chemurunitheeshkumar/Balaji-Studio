@@ -1,0 +1,1173 @@
+/*
+ * ============================================================
+ * BALAJI STUDIO Ã¢â‚¬â€œ Full Responsiveness System
+ * Breakpoints: 300px Ã¢â€ â€™ 3000px
+ * Sections: Preloader Ã‚Â· Top Bar Ã‚Â· Header Ã‚Â· Hero Ã‚Â· About
+ *           Services Ã‚Â· Portfolio Ã‚Â· Packages Ã‚Â· Stats Ã‚Â·
+ *           Testimonials Ã‚Â· Contact Ã‚Â· Footer
+ * ============================================================
+ */
+
+/* ============================================================
+   0. GLOBAL BASE
+   ============================================================ */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+img,
+video,
+svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ============================================================
+   1. PRELOADER
+   ============================================================ */
+/* Preloader logo (new bsp-* system) */
+@media (max-width: 480px) {
+    .bsp-logo-img {
+        width: 140px !important;
+    }
+
+    .bsp-tagline {
+        font-size: 9px !important;
+        letter-spacing: 0.14em !important;
+    }
+}
+
+@media (min-width: 481px) and (max-width: 767px) {
+    .bsp-logo-img {
+        width: 170px !important;
+    }
+}
+
+/* Legacy spinner preloader */
+@media (max-width: 480px) {
+    .preloader .animation-preloader .spinner {
+        width: 5em !important;
+        height: 5em !important;
+        margin-bottom: 1.5em !important;
+    }
+
+    .preloader .animation-preloader .txt-loading {
+        font-size: 1.6em !important;
+        white-space: nowrap !important;
+        letter-spacing: 2px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .preloader .animation-preloader .spinner {
+        width: 4.5em !important;
+        height: 4.5em !important;
+        margin-bottom: 2em !important;
+    }
+
+    .preloader .animation-preloader .txt-loading {
+        font-size: 1.3em !important;
+        white-space: nowrap !important;
+        letter-spacing: 2px !important;
+    }
+}
+
+/* ============================================================
+   2. TOP BAR
+   ============================================================ */
+@media (max-width: 767px) {
+    .top-bar {
+        display: none !important;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .top-bar-wrapper {
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+    }
+
+    .top-bar-wrapper .contact-list li {
+        font-size: 12px !important;
+    }
+
+    .top-bar-right .top-social a {
+        width: 28px !important;
+        height: 28px !important;
+        font-size: 12px !important;
+    }
+}
+
+/* ============================================================
+   3. HEADER / NAVIGATION
+   ============================================================ */
+@media (max-width: 991px) {
+
+    .header-logo img,
+    .header-logo-2 img {
+        height: 50px !important;
+        width: auto !important;
+    }
+
+    .header-main {
+        justify-content: space-between !important;
+        padding: 10px 15px !important;
+    }
+
+    /* Hide desktop menu */
+    .main-menu,
+    .mean__menu-wrapper {
+        display: none !important;
+    }
+
+    /* Show hamburger */
+    .mobile-menu-btn,
+    .hamburger-btn,
+    .meanmenu-reveal {
+        display: flex !important;
+    }
+
+    .header-right .theme-btn {
+        display: none !important;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    .main-menu ul li a {
+        font-size: 13px !important;
+        padding: 0 10px !important;
+    }
+
+    .header-logo img {
+        height: 55px !important;
+    }
+
+    .theme-btn {
+        font-size: 13px !important;
+        padding: 10px 20px !important;
+    }
+}
+
+/* Sticky header */
+@media (max-width: 767px) {
+    .sticky-header {
+        padding: 8px 0 !important;
+    }
+}
+
+/* ============================================================
+   4. HERO / BANNER SECTION - Full 300px to 3000px
+   ============================================================ */
+
+/* Shared mobile fixes */
+@media (max-width: 767px) {
+    .hero-bg {
+        background-size: cover !important;
+        background-position: center center !important;
+    }
+
+    .hero-slider .hero-content p::before,
+    .hero-slider .hero-content p::after {
+        display: none !important;
+    }
+}
+
+/* 300px to 400px */
+@media (min-width: 300px) and (max-width: 400px) {
+    .hero-section.hero-1 {
+        min-height: 100svh !important;
+    }
+
+    .hero-slider .hero-items {
+        padding: 80px 15px 55px !important;
+        align-items: flex-start !important;
+    }
+
+    .hero-slider .hero-content h6 {
+        font-size: 11px !important;
+        letter-spacing: 1.5px !important;
+        margin-bottom: 8px !important;
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+    }
+
+    .hero-slider .hero-content h1 {
+        font-size: 28px !important;
+        line-height: 1.22 !important;
+        margin-bottom: 10px !important;
+    }
+
+    .hero-slider .hero-content p {
+        font-size: 15px !important;
+        line-height: 1.6 !important;
+        margin-top: 10px !important;
+        margin-bottom: 0 !important;
+    }
+
+    .hero-button {
+        margin-top: 20px !important;
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+    }
+
+    .hero-button .btn-gold,
+    .hero-button .theme-btn-outline {
+        height: 42px !important;
+        line-height: 42px !important;
+        padding: 0 14px !important;
+        font-size: 11px !important;
+        white-space: nowrap !important;
+        width: auto !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+    .hero-1 .arrow-button {
+        right: 10px !important;
+        bottom: 12px !important;
+        gap: 7px !important;
+    }
+
+    .hero-1 .arrow-button .array-prev,
+    .hero-1 .arrow-button .array-next {
+        width: 30px !important;
+        height: 30px !important;
+        font-size: 11px !important;
+    }
+}
+
+/* 401px to 480px */
+@media (min-width: 401px) and (max-width: 480px) {
+    .hero-section.hero-1 {
+        min-height: 100svh !important;
+    }
+
+    .hero-slider .hero-items {
+        padding: 85px 18px 55px !important;
+        align-items: flex-start !important;
+    }
+
+    .hero-slider .hero-content h6 {
+        font-size: 12px !important;
+        letter-spacing: 1.5px !important;
+        margin-bottom: 8px !important;
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+    }
+
+    .hero-slider .hero-content h1 {
+        font-size: 30px !important;
+        line-height: 1.2 !important;
+        margin-bottom: 10px !important;
+    }
+
+    .hero-slider .hero-content p {
+        font-size: 16px !important;
+        line-height: 1.6 !important;
+        margin-top: 10px !important;
+        margin-bottom: 0 !important;
+    }
+
+    .hero-button {
+        margin-top: 20px !important;
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        gap: 10px !important;
+    }
+
+    .hero-button .btn-gold,
+    .hero-button .theme-btn-outline {
+        height: 46px !important;
+        line-height: 46px !important;
+        padding: 0 18px !important;
+        font-size: 12px !important;
+        white-space: nowrap !important;
+        width: auto !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+    .hero-1 .arrow-button {
+        right: 12px !important;
+        bottom: 14px !important;
+        gap: 8px !important;
+    }
+
+    .hero-1 .arrow-button .array-prev,
+    .hero-1 .arrow-button .array-next {
+        width: 32px !important;
+        height: 32px !important;
+        font-size: 12px !important;
+    }
+}
+
+/* 481px to 575px */
+@media (min-width: 481px) and (max-width: 575px) {
+    .hero-slider .hero-items {
+        padding: 100px 22px 60px !important;
+    }
+
+    .hero-slider .hero-content h6 {
+        font-size: 12px !important;
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+        margin-bottom: 8px !important;
+    }
+
+    .hero-slider .hero-content h1 {
+        font-size: 32px !important;
+        line-height: 1.2 !important;
+    }
+
+    .hero-slider .hero-content p {
+        font-size: 16px !important;
+        line-height: 1.6 !important;
+        margin-top: 12px !important;
+    }
+
+    .hero-button {
+        margin-top: 22px !important;
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        gap: 10px !important;
+    }
+
+    .hero-button .btn-gold,
+    .hero-button .theme-btn-outline {
+        height: 48px !important;
+        line-height: 48px !important;
+        padding: 0 22px !important;
+        font-size: 12px !important;
+        white-space: nowrap !important;
+        width: auto !important;
+        display: inline-flex !important;
+        align-items: center !important;
+    }
+}
+
+/* 576px to 767px */
+@media (min-width: 576px) and (max-width: 767px) {
+    .hero-slider .hero-items {
+        padding: 110px 24px 70px !important;
+    }
+
+    .hero-slider .hero-content h6 {
+        font-size: 12px !important;
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+    }
+
+    .hero-slider .hero-content h1 {
+        font-size: 34px !important;
+        line-height: 1.2 !important;
+    }
+
+    .hero-slider .hero-content p {
+        font-size: 15px !important;
+        margin-top: 10px !important;
+    }
+
+    .hero-button {
+        margin-top: 26px !important;
+        gap: 14px !important;
+    }
+
+    .hero-button .btn-gold,
+    .hero-button .theme-btn-outline {
+        height: 50px !important;
+        line-height: 50px !important;
+        padding: 0 24px !important;
+        font-size: 12px !important;
+    }
+}
+
+/* 768px to 991px */
+@media (min-width: 768px) and (max-width: 991px) {
+    .hero-slider .hero-items {
+        padding: 130px 30px 90px !important;
+    }
+
+    .hero-slider .hero-content h6 {
+        font-size: 14px !important;
+    }
+
+    .hero-slider .hero-content h1 {
+        font-size: 42px !important;
+        line-height: 1.15 !important;
+    }
+
+    .hero-slider .hero-content p {
+        font-size: 16px !important;
+    }
+
+    .hero-button {
+        margin-top: 30px !important;
+        gap: 16px !important;
+    }
+
+    .hero-button .btn-gold,
+    .hero-button .theme-btn-outline {
+        height: 52px !important;
+        line-height: 52px !important;
+        padding: 0 28px !important;
+        font-size: 13px !important;
+    }
+
+    .hero-1 .arrow-button {
+        right: 30px !important;
+        bottom: 30px !important;
+    }
+}
+
+/* 992px to 1199px */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .hero-slider .hero-content h1 {
+        font-size: 54px !important;
+    }
+
+    .hero-slider .hero-content p {
+        font-size: 17px !important;
+    }
+}
+
+/* 1200px to 1400px */
+@media (min-width: 1200px) and (max-width: 1400px) {
+    .hero-slider .hero-content h1 {
+        font-size: 64px !important;
+    }
+}
+
+/* 1921px to 3000px - Ultra Wide */
+@media (min-width: 1921px) and (max-width: 3000px) {
+    .hero-slider .hero-items {
+        padding: 200px 80px 140px !important;
+    }
+
+    .hero-slider .hero-content h6 {
+        font-size: 20px !important;
+    }
+
+    .hero-slider .hero-content h1 {
+        font-size: 100px !important;
+        line-height: 1.05 !important;
+    }
+
+    .hero-slider .hero-content p {
+        font-size: 22px !important;
+        max-width: 680px !important;
+    }
+
+    .hero-button {
+        gap: 28px !important;
+        margin-top: 50px !important;
+    }
+
+    .hero-button .btn-gold,
+    .hero-button .theme-btn-outline {
+        height: 70px !important;
+        line-height: 70px !important;
+        padding: 0 50px !important;
+        font-size: 16px !important;
+    }
+
+    .hero-1 .arrow-button {
+        right: 80px !important;
+        bottom: 60px !important;
+        gap: 20px !important;
+    }
+
+    .hero-1 .arrow-button .array-prev,
+    .hero-1 .arrow-button .array-next {
+        width: 60px !important;
+        height: 60px !important;
+        font-size: 22px !important;
+    }
+}
+
+/* ============================================================
+   5. SECTION COMMON
+   ============================================================ */
+@media (max-width: 767px) {
+    .section-padding {
+        padding: 60px 0 !important;
+    }
+
+    .section-title {
+        text-align: center !important;
+    }
+
+    .section-title h2 {
+        font-size: 26px !important;
+        line-height: 1.3 !important;
+    }
+
+    .section-title h6,
+    .section-title .sub-title {
+        font-size: 13px !important;
+        text-align: center !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    .section-title h2::after {
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+    }
+
+    section.section-padding::after {
+        display: none !important;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .section-padding {
+        padding: 80px 0 !important;
+    }
+
+    .section-title h2 {
+        font-size: 32px !important;
+    }
+}
+
+/* ============================================================
+   6. ABOUT SECTION
+   ============================================================ */
+@media (max-width: 767px) {
+    .about-section-premium {
+        padding: 60px 0 !important;
+    }
+
+    .about-section-premium::before,
+    .about-section-premium::after,
+    .about-content-premium::before,
+    .about-content-premium::after {
+        display: none !important;
+    }
+
+    .about-content-premium {
+        padding-left: 0 !important;
+        text-align: center !important;
+        margin-top: 30px !important;
+    }
+
+    .about-content-premium .section-title h2 {
+        font-size: 28px !important;
+        text-align: center !important;
+        margin-bottom: 20px !important;
+    }
+
+    .about-content-premium .main-text {
+        font-size: 15px !important;
+        text-align: center !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    .mission-vision-grid {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+
+    .mv-item {
+        text-align: center !important;
+        padding: 25px !important;
+    }
+
+    .mv-item h5 {
+        justify-content: center !important;
+        font-size: 18px !important;
+    }
+
+    .about-footer {
+        text-align: center !important;
+        margin-top: 30px !important;
+    }
+
+    .about-img-wrap img,
+    .about-thumb img {
+        width: 100% !important;
+        height: auto !important;
+        border-radius: 12px !important;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .about-content-premium {
+        padding-left: 0 !important;
+    }
+
+    .mission-vision-grid {
+        grid-template-columns: 1fr 1fr !important;
+    }
+}
+
+/* ============================================================
+   7. SERVICES SECTION
+   ============================================================ */
+@media (max-width: 480px) {
+    .service-card {
+        padding: 25px 15px !important;
+        text-align: center !important;
+    }
+
+    .service-icon {
+        margin: 0 auto 15px !important;
+    }
+
+    .service-icon img {
+        width: 45px !important;
+    }
+
+    .service-card h4 {
+        font-size: 17px !important;
+    }
+
+    .service-card p {
+        font-size: 13px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .service-card {
+        margin-bottom: 20px !important;
+    }
+}
+
+/* ============================================================
+   8. PORTFOLIO SECTION
+   ============================================================ */
+@media (max-width: 480px) {
+    .portfolio-card img {
+        height: 200px !important;
+        object-fit: cover !important;
+    }
+
+    .portfolio-card h4 {
+        font-size: 15px !important;
+    }
+
+    .portfolio-filter .nav-tabs {
+        gap: 6px !important;
+        justify-content: center !important;
+        flex-wrap: wrap !important;
+    }
+
+    .portfolio-filter .nav-tabs .nav-link {
+        font-size: 12px !important;
+        padding: 7px 14px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .portfolio-card {
+        margin-bottom: 25px !important;
+    }
+
+    .portfolio-btn-wrap {
+        margin-top: 30px !important;
+        text-align: center !important;
+    }
+
+    .nav-tabs {
+        justify-content: center !important;
+        flex-wrap: wrap !important;
+        overflow-x: auto !important;
+        padding-bottom: 10px !important;
+    }
+
+    .nav-tabs .nav-item {
+        margin-right: 8px !important;
+        margin-bottom: 8px !important;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .portfolio-card img {
+        height: 250px !important;
+    }
+}
+
+/* ============================================================
+   9. PACKAGES / PRICING SECTION
+   ============================================================ */
+@media (max-width: 767px) {
+    .package-card {
+        padding: 35px 15px !important;
+        text-align: center !important;
+        margin-bottom: 30px !important;
+    }
+
+    .package-card ul {
+        display: block !important;
+        width: fit-content !important;
+        margin: 20px auto !important;
+        text-align: left !important;
+    }
+
+    .package-card .theme-btn {
+        display: table !important;
+        margin: 20px auto 0 !important;
+    }
+
+    /* Remove scaled featured card on mobile */
+    .package-card[style*="transform: scale(1.08)"] {
+        transform: scale(1) !important;
+        margin-top: 10px !important;
+        margin-bottom: 40px !important;
+    }
+
+    .package-card .price {
+        font-size: 36px !important;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .package-card {
+        padding: 40px 20px !important;
+    }
+}
+
+/* ============================================================
+   10. STATISTICS / COUNTER SECTION
+   ============================================================ */
+@media (max-width: 480px) {
+    .counter-item {
+        margin-bottom: 30px !important;
+        text-align: center !important;
+    }
+
+    .counter-item .number {
+        font-size: 36px !important;
+    }
+
+    .counter-item p {
+        font-size: 13px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .counter-section .row>div {
+        margin-bottom: 20px !important;
+    }
+}
+
+/* ============================================================
+   11. TESTIMONIALS SECTION
+   ============================================================ */
+@media (max-width: 480px) {
+    .tcard {
+        padding: 25px 15px !important;
+        margin-bottom: 20px !important;
+    }
+
+    .tcard p {
+        font-size: 14px !important;
+        line-height: 1.6 !important;
+    }
+
+    .tcard .author-info h5 {
+        font-size: 15px !important;
+    }
+
+    .tcard .author-info span {
+        font-size: 12px !important;
+    }
+
+    .tcard .quote-icon {
+        font-size: 28px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .tcard {
+        margin-bottom: 30px !important;
+    }
+}
+
+/* ============================================================
+   12. CONTACT SECTION
+   ============================================================ */
+@media (max-width: 480px) {
+
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form select {
+        font-size: 13px !important;
+        padding: 12px 15px !important;
+    }
+
+    .contact-form textarea {
+        height: 120px !important;
+    }
+
+    .contact-submit-btn {
+        width: 100% !important;
+        justify-content: center !important;
+        font-size: 14px !important;
+    }
+
+    .contact-info-item {
+        flex-direction: column !important;
+        gap: 10px !important;
+    }
+
+    .contact-info-item i {
+        font-size: 20px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .contact-form .row>div {
+        margin-bottom: 15px !important;
+    }
+
+    .contact-section {
+        padding: 60px 0 !important;
+    }
+}
+
+/* ============================================================
+   13. INSTAGRAM / GALLERY BANNER
+   ============================================================ */
+@media (max-width: 767px) {
+    .insta-thumb img {
+        width: 100% !important;
+        height: 120px !important;
+        object-fit: cover !important;
+    }
+}
+
+/* ============================================================
+   14. FOOTER Ã¢â‚¬â€œ Tight Equal Gaps on Mobile
+   ============================================================ */
+@media (max-width: 767px) {
+
+    /* Kill the giant wrapper padding */
+    .footer-widget-wrapper {
+        padding: 30px 0 20px !important;
+    }
+
+    /* Each widget: small uniform top margin */
+    .footer-widget-wrapper .single-footer-widget {
+        margin-top: 20px !important;
+        margin-bottom: 0 !important;
+        text-align: center !important;
+    }
+
+    /* Widget heading */
+    .footer-widget-wrapper .single-footer-widget .widget-head {
+        margin-bottom: 10px !important;
+    }
+
+    .footer-widget-wrapper .single-footer-widget .widget-head h3 {
+        font-size: 17px !important;
+    }
+
+    /* Footer content block */
+    .footer-widget-wrapper .single-footer-widget .footer-content {
+        margin-top: 8px !important;
+    }
+
+    /* Intro text block */
+    .footer-widget-wrapper .single-footer-widget .footer-content .text {
+        margin-bottom: 8px !important;
+    }
+
+    .footer-widget-wrapper .single-footer-widget .footer-content .text p {
+        font-size: 13px !important;
+        margin-bottom: 4px !important;
+    }
+
+    .footer-widget-wrapper .single-footer-widget .footer-content .text a {
+        font-size: 16px !important;
+    }
+
+    /* Contact list */
+    .footer-widget-wrapper .single-footer-widget .footer-content .contact-list {
+        margin-top: 6px !important;
+    }
+
+    .footer-widget-wrapper .single-footer-widget .footer-content .contact-list li {
+        font-size: 13px !important;
+        justify-content: center !important;
+        gap: 6px !important;
+        margin-bottom: 4px !important;
+    }
+
+    /* Nav list items */
+    .footer-widget-wrapper .single-footer-widget .list-items li {
+        margin-bottom: 5px !important;
+    }
+
+    .footer-widget-wrapper .single-footer-widget .list-items li a {
+        font-size: 13px !important;
+        justify-content: center !important;
+        /* Remove left padding that was for the bullet dot */
+        padding-left: 0 !important;
+        display: block !important;
+        text-align: center !important;
+    }
+
+    /* Hide the misaligned bullet dot Ã¢â‚¬â€œ looks broken when centered */
+    .footer-widget-wrapper .single-footer-widget .list-items li a::after {
+        display: none !important;
+    }
+
+    /* Subscribe form */
+    .footer-subscribe-wrap {
+        flex-direction: column !important;
+        gap: 8px !important;
+    }
+
+    .footer-subscribe-wrap input,
+    .footer-subscribe-wrap button {
+        width: 100% !important;
+        border-radius: 6px !important;
+    }
+
+    .footer-content .f-text {
+        font-size: 12px !important;
+        margin-bottom: 6px !important;
+        margin-top: 10px !important;
+    }
+
+    /* Social icons */
+    .footer-widget-wrapper .single-footer-widget .footer-content .social-item {
+        margin-top: 10px !important;
+    }
+
+    .footer-widget-wrapper .single-footer-widget .footer-content .social-item .social-icon {
+        margin-top: 8px !important;
+        gap: 10px !important;
+        justify-content: center !important;
+    }
+
+    .social-icon a {
+        width: 34px !important;
+        height: 34px !important;
+        line-height: 34px !important;
+        font-size: 13px !important;
+    }
+
+    /* Logo */
+    .footer-logo {
+        display: block !important;
+        text-align: center !important;
+    }
+
+    .footer-logo img {
+        height: 55px !important;
+        margin: 0 auto !important;
+    }
+
+    /* Footer bottom */
+    .footer-bottom {
+        padding: 14px 0 !important;
+    }
+
+    .footer-bottom p {
+        font-size: 12px !important;
+        margin: 0 !important;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .single-footer-widget {
+        margin-bottom: 30px !important;
+    }
+
+    .footer-section {
+        padding: 60px 0 30px !important;
+    }
+}
+
+/* ============================================================
+   15. OFFCANVAS MENU
+   ============================================================ */
+@media (max-width: 480px) {
+    .offcanvas__info {
+        width: 290px !important;
+    }
+
+    .offcanvas__logo img {
+        height: 50px !important;
+    }
+
+    .offcanvas__contact .contact-list li {
+        font-size: 13px !important;
+    }
+}
+
+/* ============================================================
+   16. BACK TO TOP BUTTON
+   ============================================================ */
+@media (max-width: 480px) {
+    .back-to-top {
+        width: 38px !important;
+        height: 38px !important;
+        bottom: 20px !important;
+        right: 15px !important;
+        font-size: 14px !important;
+    }
+}
+
+/* ============================================================
+   17. CONTAINERS Ã¢â‚¬â€œ GLOBAL
+   ============================================================ */
+@media (max-width: 991px) {
+
+    .container,
+    .container-fluid {
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+    }
+}
+
+@media (min-width: 1200px) and (max-width: 1400px) {
+    .container {
+        max-width: 1200px !important;
+    }
+}
+
+@media (min-width: 1401px) and (max-width: 1920px) {
+    .container {
+        max-width: 1320px !important;
+    }
+}
+
+/* ============================================================
+   18. ULTRA WIDE Ã¢â‚¬â€œ 1921px to 3000px
+   ============================================================ */
+@media (min-width: 1921px) and (max-width: 3000px) {
+
+    .container,
+    .container-fluid.px-lg-5 {
+        max-width: 1800px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    body {
+        font-size: 18px !important;
+    }
+
+    .hero-content h1 {
+        font-size: 100px !important;
+        line-height: 1.1 !important;
+    }
+
+    .hero-content h6 {
+        font-size: 20px !important;
+    }
+
+    .hero-content p {
+        font-size: 20px !important;
+    }
+
+    .section-title h2 {
+        font-size: 60px !important;
+    }
+
+    .section-title h6 {
+        font-size: 18px !important;
+    }
+
+    .portfolio-card img {
+        height: 480px !important;
+    }
+
+    .service-card {
+        padding: 50px 40px !important;
+    }
+
+    .package-card {
+        padding: 60px 50px !important;
+    }
+
+    .bsp-logo-img {
+        width: 300px !important;
+    }
+
+    .bsp-brand {
+        font-size: 30px !important;
+    }
+
+    .bsp-tagline {
+        font-size: 14px !important;
+    }
+
+    .footer-section {
+        padding: 100px 0 50px !important;
+    }
+
+    .back-to-top {
+        width: 60px !important;
+        height: 60px !important;
+        font-size: 22px !important;
+    }
+}
+
+/* ============================================================
+   19. HAMBURGER / MOBILE NAV GLOBAL
+   ============================================================ */
+@media (max-width: 1199px) {
+    .header-main {
+        justify-content: space-between !important;
+    }
+
+    .mean__menu-wrapper {
+        display: none !important;
+    }
+}
+
+/* ============================================================
+   20. HERO ARROW BUTTONS Ã¢â‚¬â€œ GLOBAL RESPONSIVE
+   ============================================================ */
+@media (max-width: 575px) {
+    .hero-1 .arrow-button {
+        right: 12px !important;
+        bottom: 18px !important;
+        gap: 8px !important;
+        padding: 6px 10px !important;
+    }
+
+    .hero-1 .arrow-button .array-prev,
+    .hero-1 .arrow-button .array-next {
+        width: 34px !important;
+        height: 34px !important;
+        font-size: 12px !important;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+    .hero-1 .arrow-button {
+        right: 20px !important;
+        bottom: 25px !important;
+    }
+}
+
+/* ============================================================
+   21. SWIPER PAGINATION DOTS
+   ============================================================ */
+@media (max-width: 767px) {
+    .swiper-pagination-bullet {
+        width: 7px !important;
+        height: 7px !important;
+    }
+}

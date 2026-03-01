@@ -1,0 +1,21 @@
+<svg width="240" height="200" viewBox="0 0 240 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logo-gold" x1="0" y1="0" x2="240" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E6C76B"/>
+      <stop offset="1" stop-color="#C9A84C"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Camera Body & Top combined -->
+  <path d="M30 70 A15 15 0 0 1 45 55 H85 L100 35 A15 15 0 0 1 115 25 H125 A15 15 0 0 1 140 35 L155 55 H195 A15 15 0 0 1 210 70 V155 A15 15 0 0 1 195 170 H45 A15 15 0 0 1 30 155 V70 Z" 
+        stroke="url(#logo-gold)" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <!-- Shutter Small Circle -->
+  <circle cx="190" cy="70" r="4.5" fill="url(#logo-gold)" />
+
+  <!-- BALAJI Text -->
+  <text x="120" y="115" text-anchor="middle" fill="url(#logo-gold)" font-family="Arial, sans-serif" font-weight="900" font-size="36" style="letter-spacing: 3px;">BALAJI</text>
+  
+  <!-- STUDIO Text -->
+  <text x="120" y="145" text-anchor="middle" fill="url(#logo-gold)" font-family="Arial, sans-serif" font-weight="500" font-size="15" style="letter-spacing: 12px;">STUDIO</text>
+</svg>
