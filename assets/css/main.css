@@ -1,7 +1,7 @@
 ﻿/*
 Theme Name: Karto 
 Author: iamlabib
-Author URI: https://themeforest.net/user/iamlabib/portfolio
+Author URI: https://themeforest.net/user/iamlabib/Events
 Description: Karto - Multipurpose Ecommerce HTML Template
 Service Html Template 
 Version: 1.0.0
@@ -12813,7 +12813,7 @@ input.main-search-input::placeholder {
   position: relative;
   overflow: hidden;
   border-radius: 4px;
-  height: 650px;
+  height: clamp(300px, 50vh, 3000px);
   width: 100%;
 }
 
@@ -12902,20 +12902,14 @@ input.main-search-input::placeholder {
   color: #000;
 }
 
-@media (max-width: 1399px) {
-  .service-image-box {
-    height: 550px;
-  }
-}
+/* service-image-box height is fluid via clamp(300px, 55vw, 3000px) — no override needed at 1399px */
 
 @media (max-width: 991px) {
   .services-section-premium .section-title h2 {
     font-size: 42px;
   }
 
-  .service-image-box {
-    height: 450px;
-  }
+  /* service-image-box height scales via clamp — no fixed override needed */
 
   .service-luxury-content {
     padding: 25px 20px;
@@ -12927,16 +12921,75 @@ input.main-search-input::placeholder {
   }
 }
 
+/* Services Section – Tablet & Mobile Responsive */
+@media (max-width: 767px) {
+  .services-section-premium {
+    padding: 60px 0;
+  }
+
+  .services-section-premium .section-title h2 {
+    font-size: 32px;
+    letter-spacing: -1px;
+    margin-bottom: 40px;
+  }
+
+  /* service-image-box: clamp(300px, 55vw, 3000px) ensures proper fluid height */
+
+  .service-luxury-content {
+    width: 90%;
+    padding: 20px 18px;
+    margin-top: -50px;
+  }
+
+  .service-luxury-content h4 {
+    font-size: 18px;
+  }
+
+  .service-card-luxury {
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 575px) {
+  .services-section-premium {
+
+    padding: 50px 0;
+  }
+
+
+  .services-section-premium .section-title h2 {
+    font-size: 26px;
+    letter-spacing: -0.5px;
+    margin-bottom: 30px;
+  }
+
+  /* image height: clamp(300px, 55vw, 3000px) — 300px floor on smallest phones */
+
+  .service-luxury-content {
+    width: 92%;
+    padding: 16px 14px;
+    margin-top: -40px;
+  }
+
+  .service-luxury-content h4 {
+    font-size: 16px;
+  }
+
+  .service-card-luxury {
+    margin-bottom: 30px;
+  }
+}
+
 /* ==========================================================================
-   PORTFOLIO SECTION - PREMIUM GRID
+   Events SECTION - PREMIUM GRID
    ========================================================================== */
-.portfolio-section-premium {
+.Events-section-premium {
   background: #000;
   padding: 100px 0;
   color: #fff;
 }
 
-.portfolio-section-premium .section-title h6 {
+.Events-section-premium .section-title h6 {
   color: #E6C76B;
   text-decoration: underline;
   text-underline-offset: 12px;
@@ -12946,7 +12999,7 @@ input.main-search-input::placeholder {
   font-weight: 500;
 }
 
-.portfolio-section-premium .section-title h2 {
+.Events-section-premium .section-title h2 {
   font-size: 64px;
   font-weight: 900;
   margin-bottom: 60px;
@@ -12954,14 +13007,14 @@ input.main-search-input::placeholder {
   letter-spacing: -2px;
 }
 
-.portfolio-nav {
+.Events-nav {
   justify-content: center;
   border: none;
   margin-bottom: 60px;
   gap: 15px;
 }
 
-.portfolio-nav .nav-link {
+.Events-nav .nav-link {
   color: rgba(255, 255, 255, 0.6) !important;
   background: transparent !important;
   border: 1px solid rgba(255, 255, 255, 0.1) !important;
@@ -12972,15 +13025,15 @@ input.main-search-input::placeholder {
   font-size: 15px !important;
 }
 
-.portfolio-nav .nav-link.active,
-.portfolio-nav .nav-link:hover {
+.Events-nav .nav-link.active,
+.Events-nav .nav-link:hover {
   background: #E6C76B !important;
   color: #000 !important;
   border-color: #E6C76B !important;
   box-shadow: 0 10px 20px rgba(230, 199, 107, 0.3);
 }
 
-.portfolio-card {
+.Events-card {
   position: relative;
   overflow: hidden;
   border-radius: 8px;
@@ -12990,14 +13043,14 @@ input.main-search-input::placeholder {
   /* Fixed height for consistency */
 }
 
-.portfolio-card img {
+.Events-card img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: all 0.8s cubic-bezier(0.19, 1, 0.22, 1);
 }
 
-.portfolio-card .portfolio-overlay {
+.Events-card .Events-overlay {
   position: absolute;
   top: 0;
   left: 0;
@@ -13014,15 +13067,15 @@ input.main-search-input::placeholder {
   backdrop-filter: blur(4px);
 }
 
-.portfolio-card:hover .portfolio-overlay {
+.Events-card:hover .Events-overlay {
   opacity: 1;
 }
 
-.portfolio-card:hover img {
+.Events-card:hover img {
   transform: scale(1.1);
 }
 
-.portfolio-overlay .icon {
+.Events-overlay .icon {
   width: 60px;
   height: 60px;
   background: #E6C76B;
@@ -13037,7 +13090,7 @@ input.main-search-input::placeholder {
   transition: all 0.4s 0.1s ease;
 }
 
-.portfolio-overlay h4 {
+.Events-overlay h4 {
   color: #fff;
   font-size: 22px;
   font-weight: 700;
@@ -13045,12 +13098,12 @@ input.main-search-input::placeholder {
   transition: all 0.4s 0.2s ease;
 }
 
-.portfolio-card:hover .portfolio-overlay .icon,
-.portfolio-card:hover .portfolio-overlay h4 {
+.Events-card:hover .Events-overlay .icon,
+.Events-card:hover .Events-overlay h4 {
   transform: translateY(0);
 }
 
-.portfolio-btn-wrap {
+.Events-btn-wrap {
   margin-top: 30px;
 }
 
@@ -13073,21 +13126,21 @@ input.main-search-input::placeholder {
 }
 
 @media (max-width: 991px) {
-  .portfolio-section-premium .section-title h2 {
+  .Events-section-premium .section-title h2 {
     font-size: 40px;
   }
 
-  .portfolio-card {
+  .Events-card {
     height: 350px;
   }
 }
 
 @media (max-width: 767px) {
-  .portfolio-nav {
+  .Events-nav {
     flex-wrap: wrap;
   }
 
-  .portfolio-nav .nav-link {
+  .Events-nav .nav-link {
     padding: 8px 20px !important;
     font-size: 14px !important;
   }
@@ -13158,15 +13211,22 @@ input.main-search-input::placeholder {
 }
 
 .feature-icon {
-  font-size: 50px;
-  color: #E6C76B;
+  width: 80px;
+  height: 80px;
   margin-bottom: 30px;
   display: inline-block;
   transition: transform 0.5s ease;
 }
 
+.feature-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 0 10px rgba(230, 199, 107, 0.3));
+}
+
 .feature-card:hover .feature-icon {
-  transform: scale(1.2) rotate(10deg);
+  transform: scale(1.1);
 }
 
 .feature-card h4 {
@@ -13458,53 +13518,252 @@ input.main-search-input::placeholder {
   letter-spacing: 1px;
 }
 
-.package-card {
-  background: #151515;
-  /* Slightly lighter than sections bg for contrast */
-  border: 1px solid rgba(230, 199, 107, 0.2) !important;
+/* ==========================================================================
+   PACKAGES SECTION - PRESTIGE GALLERY
+   ========================================================================== */
+#Packages {
+  background: #020202;
+  padding: 140px 0;
+  position: relative;
+}
+
+.gallery-card {
+  background: #0a0a0a;
+  border: 1px solid rgba(230, 199, 107, 0.15);
+  padding: 80px 25px;
+  height: 100%;
+  position: relative;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Ornate Corner Brackets */
+.gallery-card::before,
+.gallery-card::after {
+  content: '';
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  border: 2px solid #E6C76B;
+  transition: all 0.5s ease;
+  z-index: 5;
+}
+
+.gallery-card::before {
+  top: 15px;
+  left: 15px;
+  border-right: none;
+  border-bottom: none;
+}
+
+.gallery-card::after {
+  bottom: 15px;
+  right: 15px;
+  border-left: none;
+  border-top: none;
+}
+
+.gallery-card:hover {
+  background: #0f0f0f;
+  border-color: #E6C76B;
+  transform: translateY(-10px);
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.8);
+}
+
+.gallery-card:hover::before {
+  top: 10px;
+  left: 10px;
+  width: 40px;
+  height: 40px;
+}
+
+.gallery-card:hover::after {
+  bottom: 10px;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+}
+
+.gallery-header {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 50px;
+}
+
+.gallery-header .series {
+  font-size: 10px;
+  color: #E6C76B;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.gallery-header h3 {
+  font-family: 'Cinzel', serif;
+  font-size: 20px;
+  font-weight: 700;
   color: #fff;
-  border-radius: 20px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+/* Floating Gold Emblem Pricing */
+.gallery-price {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 60px;
+  display: flex;
+  justify-content: center;
+}
+
+.price-emblem {
+  width: 140px;
+  height: 140px;
+  border: 1px double rgba(230, 199, 107, 0.3);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: all 0.5s ease;
+}
+
+.gallery-card:hover .price-emblem {
+  border-color: #E6C76B;
+  box-shadow: 0 0 30px rgba(230, 199, 107, 0.2);
+  transform: scale(1.05);
+}
+
+.price-emblem .amount {
+  font-family: 'Outfit', sans-serif;
+  font-size: 42px;
+  font-weight: 900;
+  color: #E6C76B;
+  line-height: 1;
+}
+
+.price-emblem .tag {
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+.gallery-list {
+  position: relative;
+  z-index: 2;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 60px;
+  flex-grow: 1;
+}
+
+.gallery-list li {
+  padding: 15px 0;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.gallery-card:hover .gallery-list li {
+  color: #fff;
+}
+
+.gallery-footer {
+  position: relative;
+  z-index: 2;
+}
+
+.gallery-btn {
+  display: inline-block;
+  padding: 18px 40px;
+  width: 100%;
+  background: transparent;
+  border: 1px solid rgba(230, 199, 107, 0.4);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  text-decoration: none;
   transition: all 0.4s ease;
 }
 
-.package-card:not([style*="background: #000"]) {
-  background: #111 !important;
+.gallery-btn:hover {
+  background: #E6C76B;
+  color: #000;
 }
 
-.package-card h3 {
-  color: #fff;
-  font-weight: 700;
-  font-size: 28px;
+/* Featured Badge */
+.gallery-featured {
+  border-color: rgba(230, 199, 107, 0.4);
 }
 
-.package-card h2 {
-  color: #E6C76B !important;
-  font-weight: 800;
+.gallery-featured::before,
+.gallery-featured::after {
+  border-width: 3px;
 }
 
-.package-card ul {
-  display: inline-block;
-  text-align: left;
-  margin: 0 auto;
+@media (max-width: 1199px) {
+  .gallery-card {
+    padding: 60px 30px;
+    margin-bottom: 40px;
+  }
 }
 
-.package-card ul li {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 16px;
-  color: rgba(255, 255, 255, 0.8);
+
+.cine-badge {
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #E6C76B;
+  color: #000;
+  padding: 4px 20px;
+  font-size: 9px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 2px;
 }
 
-.package-card ul li i {
-  min-width: 15px;
-  font-size: 14px;
+@media (max-width: 1199px) {
+  .cine-card {
+    border-left-width: 30px;
+    border-right-width: 30px;
+    margin-bottom: 40px;
+  }
+
+  .cine-card::before {
+    left: -25px;
+  }
+
+  .cine-card::after {
+    right: -25px;
+  }
 }
 
-.package-card .theme-btn {
-  border-radius: 50px;
-  padding: 15px 35px;
+@media (max-width: 767px) {
+  .cine-card {
+    padding: 50px 15px;
+  }
+
+  .cine-price .amount {
+    font-size: 44px;
+  }
 }
+
+
+
+
+
+
+
 
 /* ===== Premium Call To Action Section ===== */
 .cta-section-premium {
@@ -13765,7 +14024,9 @@ input.main-search-input::placeholder {
   width: 100%;
   outline: none;
   transition: border-color 0.3s ease, box-shadow 0.3s ease;
-  appearance: auto;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
 }
 
 .contact-field input::placeholder,
@@ -14213,7 +14474,7 @@ section.section-padding::before {
   background: #111111;
 }
 
-#Portfolio {
+#Events {
   background: #0a0a0a;
 }
 
@@ -14271,9 +14532,9 @@ section.section-padding {
 }
 
 /* =====================================================
-   PORTFOLIO — Deep dark with side glow
+   Events — Deep dark with side glow
    ===================================================== */
-.portfolio-section-premium {
+.Events-section-premium {
   background:
     radial-gradient(ellipse 60% 50% at 0% 50%, rgba(230, 199, 107, 0.04) 0%, transparent 60%),
     radial-gradient(ellipse 60% 50% at 100% 50%, rgba(230, 199, 107, 0.04) 0%, transparent 60%),
@@ -14282,7 +14543,7 @@ section.section-padding {
 }
 
 /* Bold left colored border strip */
-.portfolio-section-premium::before {
+.Events-section-premium::before {
   content: '';
   position: absolute;
   top: 0;
@@ -14293,7 +14554,7 @@ section.section-padding {
 }
 
 /* Mirror right */
-.portfolio-section-premium::after {
+.Events-section-premium::after {
   content: '';
   position: absolute;
   top: 0;
@@ -14352,18 +14613,18 @@ section.section-padding {
 }
 
 /* =====================================================
-   PORTFOLIO IMAGE SEGREGATION & CARDS
+   Events IMAGE SEGREGATION & CARDS
    ===================================================== */
 
 /* Nav Tabs Styling */
-.portfolio-nav {
+.Events-nav {
   justify-content: center;
   border: none;
   margin-bottom: 50px;
   gap: 15px;
 }
 
-.portfolio-nav .nav-link {
+.Events-nav .nav-link {
   color: rgba(255, 255, 255, 0.6) !important;
   background: rgba(255, 255, 255, 0.04) !important;
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
@@ -14373,16 +14634,16 @@ section.section-padding {
   transition: all 0.3s ease;
 }
 
-.portfolio-nav .nav-link:hover,
-.portfolio-nav .nav-link.active {
+.Events-nav .nav-link:hover,
+.Events-nav .nav-link.active {
   color: #000 !important;
   background: linear-gradient(135deg, #E6C76B, #c9a84c) !important;
   border-color: #E6C76B !important;
   box-shadow: 0 8px 20px rgba(230, 199, 107, 0.2);
 }
 
-/* Portfolio Card Segregation */
-.portfolio-card {
+/* Events Card Segregation */
+.Events-card {
   position: relative;
   overflow: hidden;
   border-radius: 20px;
@@ -14395,7 +14656,7 @@ section.section-padding {
   height: 100%;
 }
 
-.portfolio-card img {
+.Events-card img {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
@@ -14403,19 +14664,19 @@ section.section-padding {
   display: block;
 }
 
-.portfolio-card:hover {
+.Events-card:hover {
   transform: translateY(-8px);
   border-color: rgba(230, 199, 107, 0.5);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 15px rgba(230, 199, 107, 0.2);
   z-index: 10;
 }
 
-.portfolio-card:hover img {
+.Events-card:hover img {
   transform: scale(1.1);
 }
 
 /* Premium Overlay */
-.portfolio-overlay {
+.Events-overlay {
   position: absolute;
   inset: 0;
   background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(230, 199, 107, 0.15) 100%);
@@ -14428,11 +14689,11 @@ section.section-padding {
   transition: opacity 0.4s ease;
 }
 
-.portfolio-card:hover .portfolio-overlay {
+.Events-card:hover .Events-overlay {
   opacity: 1;
 }
 
-.portfolio-overlay .icon {
+.Events-overlay .icon {
   width: 50px;
   height: 50px;
   background: #E6C76B;
@@ -14447,11 +14708,11 @@ section.section-padding {
   transition: transform 0.4s ease;
 }
 
-.portfolio-card:hover .portfolio-overlay .icon {
+.Events-card:hover .Events-overlay .icon {
   transform: translateY(0);
 }
 
-.portfolio-overlay h4 {
+.Events-overlay h4 {
   color: #fff;
   font-size: 20px;
   font-weight: 700;
@@ -14461,11 +14722,11 @@ section.section-padding {
   text-align: center;
 }
 
-.portfolio-card:hover .portfolio-overlay h4 {
+.Events-card:hover .Events-overlay h4 {
   transform: translateY(0);
 }
 
-.portfolio-btn-wrap {
+.Events-btn-wrap {
   margin-top: 50px;
 }
 
@@ -14694,4 +14955,81 @@ section.section-padding {
 .preloader.loaded .loader-section .bg {
   width: 0;
   transition: 0.7s 0.3s all cubic-bezier(0.1, 0.1, 0.1, 1);
+}
+/* WhatsApp Floating Button */
+.whatsapp-float-btn {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    background: #25d366;
+    color: #fff;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    z-index: 9999;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    text-decoration: none;
+}
+
+.whatsapp-float-btn:hover {
+    background: #128c7e;
+    transform: scale(1.1);
+    color: #fff;
+}
+
+/* Pulse Animation */.whatsapp-float-btn::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #25d366;
+    border-radius: 50%;
+    z-index: -1;
+    animation: whatsapp-pulse 2s infinite;
+}
+
+@keyframes whatsapp-pulse {
+    0% { transform: scale(1); opacity: 0.6; }
+    100% { transform: scale(1.6); opacity: 0; }
+}
+
+/* Floating Label Tooltip */.float-btn-label {
+    position: absolute;
+    left: 75px;
+    background: #fff;
+    color: #000;
+    padding: 6px 15px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(-10px);
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.whatsapp-float-btn:hover .float-btn-label {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+
+@media (max-width: 767px) {
+    .whatsapp-float-btn {
+        bottom: 20px;
+        left: 20px;
+        width: 50px;
+        height: 50px;
+        font-size: 25px;
+    }
+    .float-btn-label { display: none; }
 }

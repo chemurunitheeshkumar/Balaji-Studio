@@ -81,7 +81,8 @@
         });
 
         //>> Video Popup Start <<//
-        $(".img-popup").magnificPopup({
+        $('.services-section-premium, .Events-section-premium').magnificPopup({
+            delegate: '.img-popup',
             type: "image",
             gallery: {
                 enabled: true,

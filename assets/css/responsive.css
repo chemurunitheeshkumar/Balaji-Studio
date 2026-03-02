@@ -3,7 +3,7 @@
  * BALAJI STUDIO Ã¢â‚¬â€œ Full Responsiveness System
  * Breakpoints: 300px Ã¢â€ â€™ 3000px
  * Sections: Preloader Ã‚Â· Top Bar Ã‚Â· Header Ã‚Â· Hero Ã‚Â· About
- *           Services Ã‚Â· Portfolio Ã‚Â· Packages Ã‚Â· Stats Ã‚Â·
+ *           Services Ã‚Â· Events Ã‚Â· Packages Ã‚Â· Stats Ã‚Â·
  *           Testimonials Ã‚Â· Contact Ã‚Â· Footer
  * ============================================================
  */
@@ -650,36 +650,36 @@ svg {
 }
 
 /* ============================================================
-   8. PORTFOLIO SECTION
+   8. Events SECTION
    ============================================================ */
 @media (max-width: 480px) {
-    .portfolio-card img {
+    .Events-card img {
         height: 200px !important;
         object-fit: cover !important;
     }
 
-    .portfolio-card h4 {
+    .Events-card h4 {
         font-size: 15px !important;
     }
 
-    .portfolio-filter .nav-tabs {
+    .Events-filter .nav-tabs {
         gap: 6px !important;
         justify-content: center !important;
         flex-wrap: wrap !important;
     }
 
-    .portfolio-filter .nav-tabs .nav-link {
+    .Events-filter .nav-tabs .nav-link {
         font-size: 12px !important;
         padding: 7px 14px !important;
     }
 }
 
 @media (max-width: 767px) {
-    .portfolio-card {
+    .Events-card {
         margin-bottom: 25px !important;
     }
 
-    .portfolio-btn-wrap {
+    .Events-btn-wrap {
         margin-top: 30px !important;
         text-align: center !important;
     }
@@ -698,7 +698,7 @@ svg {
 }
 
 @media (min-width: 768px) and (max-width: 991px) {
-    .portfolio-card img {
+    .Events-card img {
         height: 250px !important;
     }
 }
@@ -1088,7 +1088,7 @@ svg {
         font-size: 18px !important;
     }
 
-    .portfolio-card img {
+    .Events-card img {
         height: 480px !important;
     }
 
@@ -1169,5 +1169,92 @@ svg {
     .swiper-pagination-bullet {
         width: 7px !important;
         height: 7px !important;
+    }
+}
+/* ============================================================
+   12. NEW SECTION RESPONSIVENESS (v3 Updates)
+   ============================================================ */
+
+/* Photography Collections (Prestige Gallery) Fix */
+@media (max-width: 991px) {
+    .gallery-card {
+        margin-bottom: 30px !important;
+        padding: 50px 25px !important;
+    }
+    
+    .gallery-header h3 {
+        font-size: 18px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .gallery-card {
+        margin-bottom: 40px !important;
+    }
+    
+    .gallery-price .amount {
+        font-size: 32px !important;
+    }
+}
+
+/* The Balaji Advantage Fix */
+@media (max-width: 767px) {
+    .feature-card {
+        padding: 35px 20px !important;
+        margin-bottom: 25px !important;
+    }
+    
+    .feature-icon {
+        width: 65px !important;
+        height: 65px !important;
+        margin-bottom: 20px !important;
+    }
+    
+    .feature-card h4 {
+        font-size: 20px !important;
+    }
+    
+    .why-choose-us-section .section-title h2 {
+        font-size: 36px !important;
+        margin-bottom: 40px !important;
+    }
+}
+
+/* Digital Creations (Services v3) */
+@media (max-width: 767px) {
+    .service-card-luxury {
+        margin-bottom: 20px !important;
+    }
+    
+    .service-luxury-content h4 {
+        font-size: 18px !important;
+    }
+}
+
+/* Timeless Moments Gallery (Events v3) */
+@media (max-width: 767px) {
+    .Events-nav {
+        gap: 10px !important;
+        justify-content: center !important;
+    }
+    
+    .Events-nav .nav-link {
+        font-size: 12px !important;
+        padding: 8px 15px !important;
+    }
+    
+    .Events-card h4 {
+        font-size: 16px !important;
+    }
+}
+
+/* Floating Controls */
+@media (max-width: 767px) {
+    .back-to-top {
+        width: 40px !important;
+        height: 40px !important;
+        line-height: 40px !important;
+        bottom: 80px !important;
+        right: 20px !important;
     }
 }
